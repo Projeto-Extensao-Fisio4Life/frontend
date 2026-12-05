@@ -1,0 +1,10 @@
+{
+  "description": "Explore Fisio4Life’s specialized physiotherapy services, care approach, professionals, and São Paulo clinics, then easily book an individual assessment.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
