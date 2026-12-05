@@ -90,7 +90,7 @@ function Logo({ light = false }: { light?: boolean }) {
       href="#inicio"
       aria-label="Fisio4Life — início"
     >
-      <img className="logo-image" src="./src/assets/logo_icone.avif" alt="Fisio4Life" />
+      <img className="logo-image" src="./src/assets/logo_icone.png" alt="Fisio4Life" />
     </a>
   );
 }
