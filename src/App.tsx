@@ -7,6 +7,12 @@ import trainingImage from "./assets/specialty-training.jpg";
 import mobilityImage from "./assets/specialty-mobility.jpg";
 import unitMoema from "./assets/unit-moema.jpg";
 import unitParaiso from "./assets/unit-paraiso.jpg";
+import annaBeatrizImage from "./assets/team/anna-beatriz.jpg";
+import fabricioLuzImage from "./assets/team/fabricio-luz.jpg";
+import luizFernandoImage from "./assets/team/luiz-fernando.jpg";
+import moniqueMartinsImage from "./assets/team/monique-martins.jpg";
+import nathaliaPontoniImage from "./assets/team/nathalia-pontoni.jpg";
+import viniciusLorenteImage from "./assets/team/vinicius-lorente.jpg";
 
 const bookingUrl =
   "https://wa.me/5511930710406?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o.";
@@ -71,6 +77,69 @@ const journey = [
   ],
 ];
 
+const teamMembers = [
+  {
+    name: "Dr. Fabricio Luz",
+    crefito: "CREFITO 277735-F",
+    image: fabricioLuzImage,
+    qualifications: [
+      "Graduado em Fisioterapia pelas Faculdades Metropolitanas Unidas.",
+      "Especialista em Fisioterapia Musculoesquelética pela Irmandade da Santa Casa de Misericórdia de São Paulo.",
+      "Especialista em Dor pela Fisio em Ortopedia.",
+    ],
+  },
+  {
+    name: "Dra. Monique Martins",
+    crefito: "CREFITO 354358-F",
+    image: moniqueMartinsImage,
+    qualifications: [
+      "Graduada em Fisioterapia pela Universidade Paulista.",
+      "Especialista em Fisioterapia Musculoesquelética pela Irmandade da Santa Casa de Misericórdia de São Paulo.",
+    ],
+  },
+  {
+    name: "Dra. Nathalia Pontoni",
+    crefito: "CREFITO 398902-F",
+    image: nathaliaPontoniImage,
+    qualifications: [
+      "Graduada em Fisioterapia pela Universidade Anhembi Morumbi.",
+      "Especialista em Fisioterapia Musculoesquelética pela Irmandade da Santa Casa de Misericórdia de São Paulo.",
+      "Aprimoramento em Coluna, Trauma Ortopédico e Pediatria Ortopédica pela Irmandade da Santa Casa de Misericórdia de São Paulo.",
+    ],
+  },
+  {
+    name: "Dra. Anna Beatriz Palma Sato",
+    crefito: "CREFITO 232699-F",
+    image: annaBeatrizImage,
+    qualifications: [
+      "Graduada em Fisioterapia pela Universidade Paulista.",
+      "Especialista em Fisioterapia Musculoesquelética pela Irmandade da Santa Casa de Misericórdia de São Paulo.",
+      "Especialista em Fisioterapia Aquática pelo Einstein Ensino.",
+    ],
+  },
+  {
+    name: "Dr. Luiz Fernando Valle",
+    crefito: "CREFITO 368288-F",
+    image: luizFernandoImage,
+    qualifications: [
+      "Graduado em Fisioterapia pelo Centro Universitário São Camilo.",
+      "Especialista em Fisioterapia Musculoesquelética pela Irmandade da Santa Casa de Misericórdia de São Paulo.",
+      "Aprimoramento em Coluna, Trauma Ortopédico e Pediatria Ortopédica pela Irmandade da Santa Casa de Misericórdia de São Paulo.",
+    ],
+  },
+  {
+    name: "Dr. Vinicius Lorente",
+    crefito: "CREFITO 387954-F",
+    image: viniciusLorenteImage,
+    qualifications: [
+      "Graduado pela PUC-SP.",
+      "Especialista em Fisioterapia Musculoesquelética pela Irmandade da Santa Casa de Misericórdia de São Paulo.",
+      "Aprimoramento em Quadril, Joelho, Pé e Fisioterapia Esportiva pela Irmandade da Santa Casa de Misericórdia de São Paulo.",
+      "Pós-graduado em Ortopedia e Traumatologia pela Faculdade Inspirar.",
+    ],
+  },
+];
+
 const Arrow = () => (
   <svg viewBox="0 0 20 20" aria-hidden="true">
     <path d="M4 10h11M10.5 4.5 16 10l-5.5 5.5" />
@@ -90,7 +159,10 @@ function Logo({ light = false }: { light?: boolean }) {
       href="#inicio"
       aria-label="Fisio4Life — início"
     >
-      <img className="logo-image" src="./src/assets/logo_icone.png" alt="Fisio4Life" />
+      <span>fisio</span>
+      <strong>4</strong>
+      <span>life</span>
+      <small>fisioterapia especializada</small>
     </a>
   );
 }
@@ -194,11 +266,11 @@ function Hero() {
       <div className="hero-content">
         <Eyebrow>Fisioterapia especializada · São Paulo</Eyebrow>
         <h1>
-          Recupere seus movimentos. <em>Retome sua liberdade.</em>
+          Fisioterapia para recuperar <em>movimento e função.</em>
         </h1>
         <p className="hero-lead">
-          Fisioterapia especializada, atendimento individualizado e cuidado baseado em evidências
-          científicas.
+          Atendimento individual de uma hora, com avaliação, tratamento e acompanhamento do mesmo
+          fisioterapeuta.
         </p>
         <div className="hero-actions">
           <ButtonLink href={bookingUrl} external>
@@ -215,7 +287,7 @@ function Hero() {
           </div>
           <div>
             <span>Atendimento</span>
-            <strong>1 fisioterapeuta especializado</strong>
+            <strong>1 fisioterapeuta · 1 paciente</strong>
           </div>
         </div>
       </div>
@@ -226,7 +298,7 @@ function Hero() {
         />
         <div className="hero-caption">
           <span>01</span>
-          <p>Cuidado que começa ouvindo você.</p>
+          <p>Atendimento individualizado em São Paulo.</p>
         </div>
       </div>
     </section>
@@ -236,7 +308,7 @@ function Hero() {
 function Differentials() {
   const items = [
     ["15+", "anos de experiência"],
-    ["100%", "atendimento personalizado"],
+    ["100%", "atendimento individualizado"],
     ["60", "minutos por sessão"],
     ["PBE", "prática baseada em evidências"],
   ];
@@ -255,40 +327,40 @@ function Differentials() {
 
 function About() {
   return (
-    <section className="about section" id="sobre">
-      <div className="about-label">
-        <Eyebrow>Sobre a Fisio4Life</Eyebrow>
-        <p>Ciência, atenção e movimento.</p>
-      </div>
-      <div className="about-main">
-        <h2>
-          Um cuidado que considera <em>a pessoa por inteiro.</em>
-        </h2>
-        <div className="about-copy">
-          <p>
-            Há mais de 15 anos, a Fisio4Life atua na prevenção e reabilitação de lesões
-            musculoesqueléticas, ortopédicas e esportivas.
-          </p>
-          <p>
-            Cada tratamento parte de uma avaliação detalhada e combina as melhores evidências
-            científicas, a experiência clínica e os objetivos individuais de cada paciente.
-          </p>
-          <p>
-            Mais do que aliviar a dor, buscamos recuperar movimentos, restaurar a funcionalidade e
-            promover autonomia para um retorno seguro à rotina, ao trabalho e ao esporte.
-          </p>
+    <section className="about-section" id="sobre">
+      <div className="about section">
+        <div className="about-label">
+          <Eyebrow>Sobre a Fisio4Life</Eyebrow>
+          <p>Fisioterapia musculoesquelética, ortopédica e esportiva.</p>
+        </div>
+        <div className="about-main">
+          <h2>
+            Atendimento individual, <em>do início ao fim.</em>
+          </h2>
+          <div className="about-copy">
+            <p>Há mais de 15 anos, a Fisio4Life atua na prevenção e reabilitação de lesões.</p>
+            <p>
+              Um fisioterapeuta acompanha cada paciente por uma hora e ajusta o plano conforme a
+              evolução.
+            </p>
+            <p>
+              As decisões combinam evidência científica, experiência clínica e os objetivos do
+              paciente.
+            </p>
+          </div>
+        </div>
+        <div className="about-image">
+          <img
+            src={movementImage}
+            alt="Pessoa praticando exercício de mobilidade em ambiente amplo"
+          />
+          <div className="image-note">
+            <span>Como atendemos</span>
+            <p>Um paciente por horário. Sessões de 60 minutos.</p>
+          </div>
         </div>
       </div>
-      <div className="about-image">
-        <img
-          src={movementImage}
-          alt="Pessoa praticando exercício de mobilidade em ambiente amplo"
-        />
-        <div className="image-note">
-          <span>Nosso princípio</span>
-          <p>Escuta ativa. Plano singular. Evolução acompanhada.</p>
-        </div>
-      </div>
+      <Method />
     </section>
   );
 }
@@ -297,13 +369,13 @@ function Specialties() {
   return (
     <section className="specialties section" id="especialidades">
       <SectionHeading
-        eyebrow="Especialidades"
+        eyebrow="Serviços"
         title={
           <>
-            Cuidado especializado para <em>cada movimento.</em>
+            Fisioterapia por <em>região do corpo.</em>
           </>
         }
-        description="Tratamentos orientados à recuperação funcional e às necessidades específicas de cada paciente."
+        description="Avaliação e reabilitação musculoesquelética, ortopédica e esportiva."
       />
       <div className="specialty-grid">
         {specialties.map((item, index) => (
@@ -336,16 +408,13 @@ function Specialties() {
 
 function Method() {
   return (
-    <section className="method section">
+    <div className="method section">
       <div className="method-intro">
-        <Eyebrow light>Nossa metodologia</Eyebrow>
+        <Eyebrow light>Etapas do atendimento</Eyebrow>
         <h2>
-          Uma jornada guiada, <em>do primeiro encontro à retomada.</em>
+          Da avaliação ao <em>retorno às atividades.</em>
         </h2>
-        <p>
-          Um fisioterapeuta dedicado a você durante toda a sessão, com decisões compartilhadas e
-          acompanhamento contínuo.
-        </p>
+        <p>O plano é definido após a avaliação e revisto de acordo com a resposta ao tratamento.</p>
       </div>
       <div className="journey">
         {journey.map(([number, title, description]) => (
@@ -356,7 +425,7 @@ function Method() {
           </div>
         ))}
       </div>
-    </section>
+    </div>
   );
 }
 
@@ -368,10 +437,7 @@ function Professionals() {
         <span>Fisioterapia musculoesquelética e esportiva</span>
       </div>
       <div className="professional-content">
-        <Eyebrow>Profissionais</Eyebrow>
-        <p className="professional-kicker">
-          Conhecimento técnico com uma presença verdadeiramente próxima.
-        </p>
+        <Eyebrow>Responsável técnico</Eyebrow>
         <div className="professional-name">
           <h2>Samir Asbahan</h2>
           <p>CREFITO 174264-F</p>
@@ -379,18 +445,51 @@ function Professionals() {
         <ul>
           <li>Graduado em Fisioterapia pelo Centro Universitário São Camilo.</li>
           <li>
-            Especialista em Fisioterapia Musculoesquelética pela Santa Casa de Misericórdia de São
-            Paulo, com aprimoramento em Quadril, Joelho, Pé, Esportiva e Ortopedia Pediátrica.
+            Especialista em Fisioterapia Musculoesquelética pela Irmandade da Santa Casa de
+            Misericórdia de São Paulo com Aprimoramento em Quadril, Joelho, Pé, Esportiva e
+            Ortopedia Pediátrica (ISCMSP).
           </li>
-          <li>Mestre em Ciências da Saúde pela Santa Casa de São Paulo.</li>
-          <li>Especialista em Fisioterapia Esportiva pela SONAFE.</li>
+          <li>Mestrado em Ciências da Saúde pela Santa Casa de SP.</li>
           <li>
-            Professor e fisioterapeuta supervisor na Especialização em Fisioterapia
-            Musculoesquelética da Santa Casa de São Paulo.
+            Especialista em Fisioterapia Esportiva pela Sociedade Nacional de Fisioterapia Esportiva
+            — SONAFE.
+          </li>
+          <li>
+            Atualmente é professor e fisioterapeuta supervisor do Grupo de Joelho, Quadril, Pé e
+            Esporte na Especialização em Fisioterapia Musculoesquelética da Santa Casa de SP.
           </li>
         </ul>
         <ButtonLink href={bookingUrl} variant="outline" external>
           Conversar com a equipe
+        </ButtonLink>
+      </div>
+      <div className="team-block">
+        <div className="team-heading">
+          <Eyebrow>Nossa equipe</Eyebrow>
+          <h2>Equipe Fisio4Life</h2>
+          <p>Fisioterapeutas especializados, com atendimento individual durante toda a sessão.</p>
+        </div>
+        <div className="team-grid">
+          {teamMembers.map((member, index) => (
+            <article className="team-card" key={member.name}>
+              <div className="team-photo">
+                <img src={member.image} alt={`Fisioterapeuta ${member.name}`} />
+                <span>0{index + 1}</span>
+              </div>
+              <div className="team-card-name">
+                <h3>{member.name}</h3>
+                <p>{member.crefito}</p>
+              </div>
+              <ul className="team-qualifications">
+                {member.qualifications.map((qualification) => (
+                  <li key={qualification}>{qualification}</li>
+                ))}
+              </ul>
+            </article>
+          ))}
+        </div>
+        <ButtonLink href={bookingUrl} variant="outline" external>
+          Agendar com a equipe
         </ButtonLink>
       </div>
     </section>
@@ -421,7 +520,7 @@ function Plans() {
         eyebrow="Planos especializados"
         title={
           <>
-            Objetivos diferentes. <em>O mesmo cuidado.</em>
+            Formas de <em>atendimento.</em>
           </>
         }
       />
@@ -460,7 +559,7 @@ function Units() {
         eyebrow="Onde estamos"
         title={
           <>
-            Duas unidades em São Paulo. <em>O mesmo padrão de cuidado.</em>
+            Unidades <em>Paraíso e Moema.</em>
           </>
         }
       />
@@ -507,7 +606,7 @@ function Knowledge() {
           eyebrow="Conteúdo & conhecimento"
           title={
             <>
-              Informação também faz parte <em>do cuidado.</em>
+              Conteúdo sobre <em>fisioterapia.</em>
             </>
           }
         />
@@ -546,11 +645,9 @@ function FinalCta() {
     <section className="final-cta" id="contato">
       <Eyebrow light>Próximo passo</Eyebrow>
       <h2>
-        Seu movimento merece <em>atenção especializada.</em>
+        Agende uma <em>avaliação.</em>
       </h2>
-      <p>
-        Converse com a nossa equipe. Vamos entender seu momento e orientar o início do seu cuidado.
-      </p>
+      <p>Fale com a equipe e escolha a unidade mais conveniente para você.</p>
       <ButtonLink href={bookingUrl} variant="light" external>
         Agendar minha avaliação
       </ButtonLink>
@@ -619,9 +716,8 @@ export default function App() {
         <Hero />
         <Differentials />
         <About />
-        <Specialties />
-        <Method />
         <Professionals />
+        <Specialties />
         <Plans />
         <Units />
         <Knowledge />
