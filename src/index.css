@@ -81,6 +81,10 @@
 .eyebrow--light {
   color: rgba(255, 255, 255, 0.64);
 }
+.logo-image{
+  width: 100px;
+  height: auto;
+}
 
 .section-heading {
   display: grid;

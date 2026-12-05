@@ -1,4 +1,5 @@
 import { useState } from "react";
+import logoImage from "./assets/logo_icone.png";
 import heroImage from "./assets/hero-physio.png";
 import samirImage from "./assets/samir-asbahan.png";
 import movementImage from "./assets/specialty-movement.jpg";
@@ -159,10 +160,7 @@ function Logo({ light = false }: { light?: boolean }) {
       href="#inicio"
       aria-label="Fisio4Life — início"
     >
-      <span>fisio</span>
-      <strong>4</strong>
-      <span>life</span>
-      <small>fisioterapia especializada</small>
+      <img className="logo-image" src={logoImage} alt=""  />
     </a>
   );
 }
