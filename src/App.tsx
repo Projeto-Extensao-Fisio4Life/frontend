@@ -1,5 +1,6 @@
 import { useState } from "react";
-import logoImage from "./assets/logo_icone.png";
+import logoDark from "./assets/brand/logo-dark.png";
+import logoLight from "./assets/brand/logo-light.png";
 import heroImage from "./assets/hero-physio.png";
 import samirImage from "./assets/samir-asbahan.png";
 import movementImage from "./assets/specialty-movement.jpg";
@@ -160,7 +161,8 @@ function Logo({ light = false }: { light?: boolean }) {
       href="#inicio"
       aria-label="Fisio4Life — início"
     >
-      <img className="logo-image" src={logoImage} alt=""  />
+      <img className="brand-logo brand-logo--light" src={logoLight} alt="Fisio4Life" />
+      <img className="brand-logo brand-logo--dark" src={logoDark} alt="" aria-hidden="true" />
     </a>
   );
 }
@@ -226,6 +228,9 @@ function Header() {
           ))}
         </nav>
         <div className="header-action">
+          <a className="header-login" href="/entrar/paciente">
+            Entrar
+          </a>
           <ButtonLink href={bookingUrl} external>
             Agendar avaliação
           </ButtonLink>
@@ -249,6 +254,10 @@ function Header() {
               {label}
             </a>
           ))}
+          <a href="/entrar/paciente" onClick={() => setOpen(false)}>
+            <span>07</span>
+            Entrar
+          </a>
           <ButtonLink href={bookingUrl} external>
             Agendar avaliação
           </ButtonLink>
@@ -285,7 +294,7 @@ function Hero() {
           </div>
           <div>
             <span>Atendimento</span>
-            <strong>1 fisioterapeuta · 1 paciente</strong>
+            <strong>Fisioterapeutas qualificados</strong>
           </div>
         </div>
       </div>
@@ -296,7 +305,7 @@ function Hero() {
         />
         <div className="hero-caption">
           <span>01</span>
-          <p>Atendimento individualizado em São Paulo.</p>
+          <p>Atendimento personalizado em São Paulo.</p>
         </div>
       </div>
     </section>
@@ -306,7 +315,7 @@ function Hero() {
 function Differentials() {
   const items = [
     ["15+", "anos de experiência"],
-    ["100%", "atendimento individualizado"],
+    ["100%", "atendimento personalizado"],
     ["60", "minutos por sessão"],
     ["PBE", "prática baseada em evidências"],
   ];
@@ -333,7 +342,7 @@ function About() {
         </div>
         <div className="about-main">
           <h2>
-            Atendimento individual, <em>do início ao fim.</em>
+            Atendimento personalizado, <em>do início ao fim.</em>
           </h2>
           <div className="about-copy">
             <p>Há mais de 15 anos, a Fisio4Life atua na prevenção e reabilitação de lesões.</p>
@@ -354,7 +363,7 @@ function About() {
           />
           <div className="image-note">
             <span>Como atendemos</span>
-            <p>Um paciente por horário. Sessões de 60 minutos.</p>
+            <p>Um ou mais pacientes por horário. Sessões de 60 minutos.</p>
           </div>
         </div>
       </div>

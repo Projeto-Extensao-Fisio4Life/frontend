@@ -1,25 +1,170 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 
+@font-face {
+  font-family: "Poppins";
+  src: url("/fonts/poppins-regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("/fonts/poppins-italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("/fonts/poppins-medium.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("/fonts/poppins-semibold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("/fonts/poppins-bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
 :root {
+  color-scheme: light;
+
+  /* Marca */
   --orange: #ff6338;
   --orange-dark: #db4921;
+
+  /* Superfícies e texto */
   --slate: #637780;
   --ink: #171b1d;
   --ink-soft: #2a3033;
   --paper: #f5f4f0;
+  --paper-soft: #eceae4;
+  --surface: #ffffff;
+  --surface-muted: #ffffff;
   --white: #ffffff;
   --line: #d9d8d3;
+  --line-soft: #e8e8e8;
   --muted: #6f7476;
-  --serif: "DM Serif Display", Georgia, serif;
-  --sans: "Manrope", Arial, sans-serif;
+  --muted-strong: #666666;
+
+  /* Cabeçalho e superfícies profundas */
+  --header-bg: rgba(245, 244, 240, 0.94);
+  --header-border: rgba(23, 27, 29, 0.1);
+  --deep: #171b1d;
+  --deep-2: #20201e;
+  --deep-3: #2d2d2d;
+  --deep-hover: #373734;
+  --deep-line: #45453f;
+  --deep-text: #dddddd;
+  --deep-text-strong: #f5f5f5;
+  --photo-caption-bg: #637780;
+  --photo-placeholder: #e1dfd8;
+  --image-placeholder: #2a3033;
+
+  /* Componentes */
+  --on-accent: #171b1d;
+  --on-deep: #ffffff;
+  --input-bg: #ffffff;
+  --input-border: #666666;
+  --light-button-bg: #ffffff;
+  --light-button-bg-hover: #f5f4f0;
+  --light-button-fg: #171b1d;
+  --danger: #b42318;
+  --danger-bg: #fde9e9;
+  --success: #146c36;
+  --success-bg: #e4f8ec;
+  --info: #1a1a1a;
+  --info-bg: #e7effd;
+  --accent-soft: #fff0eb;
+  --focus-ring: rgba(255, 99, 56, 0.28);
+  --hover-tint: rgba(0, 0, 0, 0.06);
+  --shadow-color: rgba(0, 0, 0, 0.05);
+  --shadow-strong: rgba(20, 23, 22, 0.16);
+
+  /* Controle de tema */
+  --theme-toggle-bg: rgba(255, 255, 255, 0.94);
+  --theme-toggle-border: #d9d8d3;
+  --theme-toggle-fg: #171b1d;
+  --theme-toggle-muted: #6f7476;
+  --theme-toggle-thumb: #fff0eb;
+
+  /* Tipografia e layout */
+  --serif: "Poppins", Arial, sans-serif;
+  --sans: "Poppins", Arial, sans-serif;
   --page: min(100% - 48px, 1320px);
   --section-space: clamp(96px, 10vw, 168px);
   --ease: 250ms cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --slate: #a9b8be;
+  --ink: #f2f1ec;
+  --ink-soft: #d6d5cf;
+  --paper: #141513;
+  --paper-soft: #1b1c19;
+  --surface: #1e1f1c;
+  --surface-muted: #24251f;
+  --line: #34362f;
+  --line-soft: #34362f;
+  --muted: #aaa8a0;
+  --muted-strong: #aaa8a0;
+
+  --header-bg: rgba(18, 19, 16, 0.9);
+  --header-border: rgba(255, 255, 255, 0.08);
+  --deep: #0e0f0d;
+  --deep-2: #171815;
+  --deep-3: #20211d;
+  --deep-hover: #2a2b26;
+  --deep-line: #3a3b35;
+  --deep-text: #d8d7d1;
+  --deep-text-strong: #f7f6f1;
+  --photo-caption-bg: #374448;
+  --photo-placeholder: #24251f;
+  --image-placeholder: #1e1f1c;
+
+  --input-bg: #191a17;
+  --input-border: #5a5c54;
+  --light-button-bg: #ffffff;
+  --light-button-bg-hover: #f5f4f0;
+  --light-button-fg: #171b1d;
+  --danger: #ff9b91;
+  --danger-bg: #3a1f1e;
+  --success: #7fe0a1;
+  --success-bg: #14301f;
+  --info: #9cc4ff;
+  --info-bg: #162a44;
+  --accent-soft: #2c1d17;
+  --focus-ring: rgba(255, 99, 56, 0.45);
+  --hover-tint: rgba(255, 255, 255, 0.07);
+  --shadow-color: rgba(0, 0, 0, 0.35);
+  --shadow-strong: rgba(0, 0, 0, 0.5);
+
+  --theme-toggle-bg: rgba(30, 31, 28, 0.94);
+  --theme-toggle-border: #3a3b35;
+  --theme-toggle-fg: #f2f1ec;
+  --theme-toggle-muted: #a6a49c;
+  --theme-toggle-thumb: #2c1d17;
+}
+
 @layer base {
   html {
+    background: var(--paper);
     scroll-behavior: smooth;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -29,6 +174,9 @@
     background: var(--paper);
     color: var(--ink);
     font-family: var(--sans);
+    transition:
+      background-color 220ms ease,
+      color 220ms ease;
   }
 
   img {
@@ -51,6 +199,132 @@
 ::selection {
   background: var(--orange);
   color: var(--white);
+}
+
+/* Logotipos: versão escura sobre fundos claros e versão clara sobre fundos escuros. */
+.brand-logo {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.brand-logo--dark {
+  display: none;
+}
+
+[data-theme="dark"] .brand-logo--light {
+  display: none;
+}
+
+[data-theme="dark"] .brand-logo--dark {
+  display: block;
+}
+
+/* Força o logotipo claro em superfícies escuras, mesmo no tema claro. */
+.logo--light .brand-logo--light,
+.op-brand--tone-light .brand-logo--light {
+  display: none;
+}
+
+.logo--light .brand-logo--dark,
+.op-brand--tone-light .brand-logo--dark {
+  display: block;
+}
+
+/* Controle global de tema — canto inferior esquerdo. */
+.theme-toggle {
+  position: fixed;
+  z-index: 45;
+  left: 20px;
+  bottom: max(20px, env(safe-area-inset-bottom));
+  display: grid;
+  width: 68px;
+  height: 38px;
+  padding: 3px;
+  border: 1px solid var(--theme-toggle-border);
+  border-radius: 999px;
+  background: var(--theme-toggle-bg);
+  box-shadow: 0 10px 26px var(--shadow-strong);
+  grid-template-columns: repeat(2, 30px);
+  place-items: center;
+  color: var(--theme-toggle-fg);
+  backdrop-filter: blur(14px);
+  cursor: pointer;
+  transition:
+    background-color 220ms ease,
+    border-color 220ms ease,
+    box-shadow 220ms ease,
+    color 220ms ease,
+    transform 120ms ease;
+}
+
+.theme-toggle:hover {
+  border-color: var(--orange);
+}
+
+.theme-toggle:active {
+  transform: scale(0.96);
+}
+
+.theme-toggle:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 3px;
+}
+
+.theme-toggle__thumb {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--theme-toggle-thumb);
+  transition: transform 240ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+[data-theme="dark"] .theme-toggle__thumb {
+  transform: translateX(30px);
+}
+
+.theme-toggle__icon {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  width: 100%;
+  height: 100%;
+  place-items: center;
+  color: var(--theme-toggle-muted);
+  transition: color 200ms ease;
+}
+
+.theme-toggle__icon svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+[data-theme="light"] .theme-toggle__icon--sun,
+[data-theme="dark"] .theme-toggle__icon--moon {
+  color: var(--orange);
+}
+
+/* Entre 768px e 1023px a barra lateral vira um trilho de 80px: desloca o
+   controle para não cobrir os ícones do menu. */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .theme-toggle {
+    left: 96px;
+  }
+}
+
+@media (max-width: 480px) {
+  .theme-toggle {
+    left: 16px;
+    bottom: max(16px, env(safe-area-inset-bottom));
+  }
 }
 
 .section {
@@ -81,10 +355,6 @@
 .eyebrow--light {
   color: rgba(255, 255, 255, 0.64);
 }
-.logo-image{
-  width: 100px;
-  height: auto;
-}
 
 .section-heading {
   display: grid;
@@ -114,7 +384,9 @@
 h2 em,
 h1 em {
   color: var(--orange);
-  font-weight: 400;
+  font-family: "Poppins", Arial, sans-serif;
+  font-style: italic;
+  font-weight: 600;
 }
 
 .section-heading > p {
@@ -173,16 +445,16 @@ h1 em {
 
 .button--outline:hover {
   background: var(--ink);
-  color: var(--white);
+  color: var(--paper);
 }
 
 .button--light {
-  background: var(--white);
-  color: var(--ink);
+  background: var(--light-button-bg);
+  color: var(--light-button-fg);
 }
 
 .button--light:hover {
-  background: var(--paper);
+  background: var(--light-button-bg-hover);
 }
 
 .button--text {
@@ -196,9 +468,12 @@ h1 em {
   position: sticky;
   z-index: 50;
   top: 0;
-  border-bottom: 1px solid rgba(23, 27, 29, 0.1);
-  background: rgba(245, 244, 240, 0.94);
+  border-bottom: 1px solid var(--header-border);
+  background: var(--header-bg);
   backdrop-filter: blur(16px);
+  transition:
+    background-color 220ms ease,
+    border-color 220ms ease;
 }
 
 .header-inner {
@@ -212,46 +487,14 @@ h1 em {
 }
 
 .logo {
-  position: relative;
-  display: inline-flex;
-  width: max-content;
-  align-items: baseline;
-  color: var(--slate);
-  font-size: 25px;
-  font-style: italic;
-  font-weight: 700;
-  letter-spacing: -0.07em;
-  line-height: 1;
+  display: block;
+  width: 118px;
   text-decoration: none;
 }
 
-.logo strong {
-  margin-inline: 1px;
-  color: var(--orange);
-  font-family: var(--serif);
-  font-size: 46px;
-  font-style: normal;
-  font-weight: 400;
-}
-
-.logo small {
-  position: absolute;
-  right: 0;
-  bottom: -3px;
-  color: var(--ink);
-  font-size: 5px;
-  font-style: normal;
-  font-weight: 700;
-  letter-spacing: 0.11em;
-  text-transform: uppercase;
-}
-
-.logo--light {
-  color: #97a8af;
-}
-
-.logo--light small {
-  color: rgba(255, 255, 255, 0.64);
+.logo img {
+  width: 100%;
+  height: auto;
 }
 
 .desktop-nav {
@@ -274,6 +517,19 @@ h1 em {
 
 .header-action .button {
   min-height: 46px;
+}
+
+.header-action {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header-login {
+  color: var(--ink);
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
 }
 
 .menu-toggle,
@@ -390,8 +646,8 @@ h1 em {
   width: 46%;
   min-width: 230px;
   padding: 25px 27px;
-  background: var(--ink);
-  color: var(--white);
+  background: var(--deep);
+  color: var(--on-deep);
   grid-template-columns: auto 1fr;
   gap: 24px;
 }
@@ -549,7 +805,7 @@ h1 em {
   position: relative;
   height: clamp(360px, 39vw, 560px);
   overflow: hidden;
-  background: var(--ink-soft);
+  background: var(--image-placeholder);
 }
 
 .specialty-image img {
@@ -645,8 +901,8 @@ h1 em {
   width: 100%;
   max-width: none;
   padding-inline: max(24px, calc((100% - 1320px) / 2));
-  background: var(--ink);
-  color: var(--white);
+  background: var(--deep);
+  color: var(--on-deep);
   grid-template-columns: minmax(300px, 0.65fr) 1fr;
   gap: clamp(64px, 9vw, 150px);
 }
@@ -714,7 +970,7 @@ h1 em {
 .professional-photo {
   position: relative;
   min-height: 720px;
-  background: #e1dfd8;
+  background: var(--photo-placeholder);
   overflow: hidden;
 }
 
@@ -732,8 +988,8 @@ h1 em {
   bottom: 0;
   width: 210px;
   padding: 22px 25px;
-  background: var(--slate);
-  color: var(--white);
+  background: var(--photo-caption-bg);
+  color: var(--on-deep);
   font-size: 10px;
   font-weight: 600;
   line-height: 1.5;
@@ -836,7 +1092,7 @@ h1 em {
   position: relative;
   aspect-ratio: 3 / 4;
   overflow: hidden;
-  background: #e2dfd8;
+  background: var(--photo-placeholder);
 }
 
 .team-photo img {
@@ -944,7 +1200,7 @@ h1 em {
 
 .plans-list article:hover {
   padding-inline: 22px;
-  background: var(--white);
+  background: var(--surface);
 }
 
 .plans-list span {
@@ -983,7 +1239,8 @@ h1 em {
 }
 
 .unit {
-  background: var(--white);
+  background: var(--surface);
+  transition: background-color 220ms ease;
 }
 
 .unit-image {
@@ -1200,7 +1457,7 @@ h1 em {
 
 .final-cta h2 em {
   display: block;
-  color: var(--ink);
+  color: var(--on-accent);
 }
 
 .final-cta > p {
@@ -1225,9 +1482,9 @@ h1 em {
 }
 
 footer {
-  padding: 90px max(24px, calc((100% - 1320px) / 2)) 28px;
-  background: var(--ink);
-  color: var(--white);
+  padding: 90px max(24px, calc((100% - 1320px) / 2)) 80px;
+  background: var(--deep);
+  color: var(--on-deep);
 }
 
 .footer-main {
@@ -1430,7 +1687,8 @@ footer {
     overflow: hidden;
     transition:
       height 350ms ease,
-      opacity 250ms ease;
+      opacity 250ms ease,
+      background-color 220ms ease;
   }
 
   .mobile-menu--open {

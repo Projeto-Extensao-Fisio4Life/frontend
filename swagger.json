@@ -1,0 +1,4956 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "OpenAPI definition",
+    "version": "v0"
+  },
+  "servers": [
+    {
+      "url": "http://localhost:8080",
+      "description": "Generated server url"
+    }
+  ],
+  "paths": {
+    "/api/usuarios/{id}": {
+      "get": {
+        "tags": [
+          "usuario-controller"
+        ],
+        "operationId": "buscarPorId",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/UsuarioResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "usuario-controller"
+        ],
+        "operationId": "atualizar",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UsuarioRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/UsuarioResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "usuario-controller"
+        ],
+        "operationId": "excluir",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/sessoes/{id}": {
+      "get": {
+        "tags": [
+          "sessao-controller"
+        ],
+        "operationId": "buscarPorId_1",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/SessaoResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "sessao-controller"
+        ],
+        "operationId": "atualizar_1",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SessaoRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/SessaoResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "sessao-controller"
+        ],
+        "operationId": "excluir_1",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/servicos/{id}": {
+      "get": {
+        "tags": [
+          "servico-controller"
+        ],
+        "operationId": "buscarPorId_2",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ServicoResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "servico-controller"
+        ],
+        "operationId": "atualizar_2",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ServicoRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ServicoResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "servico-controller"
+        ],
+        "operationId": "excluir_2",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/prontuarios/{id}": {
+      "get": {
+        "tags": [
+          "prontuario-controller"
+        ],
+        "operationId": "buscarPorId_3",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProntuarioResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "prontuario-controller"
+        ],
+        "operationId": "atualizar_3",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProntuarioRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProntuarioResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "prontuario-controller"
+        ],
+        "operationId": "excluir_3",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/pagamentos/{id}": {
+      "get": {
+        "tags": [
+          "pagamento-controller"
+        ],
+        "operationId": "buscarPorId_4",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/PagamentoResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "pagamento-controller"
+        ],
+        "operationId": "atualizar_4",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PagamentoRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/PagamentoResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "pagamento-controller"
+        ],
+        "operationId": "excluir_4",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/pacientes/{id}": {
+      "get": {
+        "tags": [
+          "paciente-controller"
+        ],
+        "operationId": "buscarPorId_5",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/PacienteResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "paciente-controller"
+        ],
+        "operationId": "atualizar_5",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PacienteRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/PacienteResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "paciente-controller"
+        ],
+        "operationId": "excluir_5",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/fisioterapeutas/{id}": {
+      "get": {
+        "tags": [
+          "fisioterapeuta-controller"
+        ],
+        "operationId": "buscarPorId_6",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/FisioterapeutaResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "fisioterapeuta-controller"
+        ],
+        "operationId": "atualizar_6",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/FisioterapeutaRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/FisioterapeutaResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "fisioterapeuta-controller"
+        ],
+        "operationId": "excluir_6",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/exercicios/{id}": {
+      "get": {
+        "tags": [
+          "exercicio-controller"
+        ],
+        "operationId": "buscarPorId_7",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExercicioResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "exercicio-controller"
+        ],
+        "operationId": "atualizar_7",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ExercicioRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExercicioResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "exercicio-controller"
+        ],
+        "operationId": "excluir_7",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/exercicios-passados/{id}": {
+      "get": {
+        "tags": [
+          "exercicio-passado-controller"
+        ],
+        "operationId": "buscarPorId_8",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExercicioPassadoResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "exercicio-passado-controller"
+        ],
+        "operationId": "atualizar_8",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ExercicioPassadoRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExercicioPassadoResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "exercicio-passado-controller"
+        ],
+        "operationId": "excluir_8",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/evolucoes/{id}": {
+      "get": {
+        "tags": [
+          "evolucao-controller"
+        ],
+        "operationId": "buscarPorId_9",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/EvolucaoResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "evolucao-controller"
+        ],
+        "operationId": "atualizar_9",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EvolucaoRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/EvolucaoResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "evolucao-controller"
+        ],
+        "operationId": "excluir_9",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/escalas/{id}": {
+      "get": {
+        "tags": [
+          "escala-controller"
+        ],
+        "operationId": "buscarPorId_10",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/EscalaResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "escala-controller"
+        ],
+        "operationId": "atualizar_10",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EscalaRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/EscalaResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "escala-controller"
+        ],
+        "operationId": "excluir_10",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/escalas-respostas/{id}": {
+      "get": {
+        "tags": [
+          "escala-respostas-controller"
+        ],
+        "operationId": "buscarPorId_11",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/EscalaRespostasResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "escala-respostas-controller"
+        ],
+        "operationId": "atualizar_11",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EscalaRespostasRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/EscalaRespostasResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "escala-respostas-controller"
+        ],
+        "operationId": "excluir_11",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/escalas-prontuario/{id}": {
+      "get": {
+        "tags": [
+          "escala-prontuario-controller"
+        ],
+        "operationId": "buscarPorId_12",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/EscalaProntuarioResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "escala-prontuario-controller"
+        ],
+        "operationId": "atualizar_12",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EscalaProntuarioRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/EscalaProntuarioResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "escala-prontuario-controller"
+        ],
+        "operationId": "excluir_12",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/escalas-perguntas/{id}": {
+      "get": {
+        "tags": [
+          "escala-perguntas-controller"
+        ],
+        "operationId": "buscarPorId_13",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/EscalaPerguntasResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "escala-perguntas-controller"
+        ],
+        "operationId": "atualizar_13",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EscalaPerguntasRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/EscalaPerguntasResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "escala-perguntas-controller"
+        ],
+        "operationId": "excluir_13",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/enderecos/{id}": {
+      "get": {
+        "tags": [
+          "endereco-controller"
+        ],
+        "operationId": "buscarPorId_14",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/EnderecoResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "endereco-controller"
+        ],
+        "operationId": "atualizar_14",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EnderecoRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/EnderecoResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "endereco-controller"
+        ],
+        "operationId": "excluir_14",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/documentos-prontuario/{id}": {
+      "get": {
+        "tags": [
+          "documento-prontuario-controller"
+        ],
+        "operationId": "buscarPorId_15",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/DocumentoProntuarioResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "documento-prontuario-controller"
+        ],
+        "operationId": "atualizar_15",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DocumentoProntuarioRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/DocumentoProntuarioResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "documento-prontuario-controller"
+        ],
+        "operationId": "excluir_15",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/clinicas/{id}": {
+      "get": {
+        "tags": [
+          "clinica-controller"
+        ],
+        "operationId": "buscarPorId_16",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ClinicaResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "clinica-controller"
+        ],
+        "operationId": "atualizar_16",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ClinicaRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ClinicaResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "clinica-controller"
+        ],
+        "operationId": "excluir_16",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/bloqueio-agenda/{id}": {
+      "get": {
+        "tags": [
+          "bloqueio-agenda-controller"
+        ],
+        "operationId": "buscarPorId_17",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/BloqueioAgendaResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "bloqueio-agenda-controller"
+        ],
+        "operationId": "atualizar_17",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BloqueioAgendaRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/BloqueioAgendaResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "bloqueio-agenda-controller"
+        ],
+        "operationId": "deletar",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/agendamentos/{id}": {
+      "get": {
+        "tags": [
+          "agendamento-controller"
+        ],
+        "operationId": "buscarPorId_18",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/AgendamentoResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "agendamento-controller"
+        ],
+        "operationId": "atualizar_18",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AgendamentoRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/AgendamentoResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "agendamento-controller"
+        ],
+        "operationId": "cancelar",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/agenda-fisioterapeuta/{id}": {
+      "get": {
+        "tags": [
+          "agenda-fisioterapeuta-controller"
+        ],
+        "operationId": "buscarPorId_19",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/AgendaFisioterapeutaResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "agenda-fisioterapeuta-controller"
+        ],
+        "operationId": "atualizar_19",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AgendaFisioterapeutaRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/AgendaFisioterapeutaResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "agenda-fisioterapeuta-controller"
+        ],
+        "operationId": "deletar_1",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/auth/login/{tipo}": {
+      "post": {
+        "tags": [
+          "auth-controller"
+        ],
+        "operationId": "login",
+        "parameters": [
+          {
+            "name": "tipo",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AuthRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/AuthResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/usuarios": {
+      "get": {
+        "tags": [
+          "usuario-controller"
+        ],
+        "operationId": "listarTodos",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/UsuarioResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "usuario-controller"
+        ],
+        "operationId": "salvar",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UsuarioRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/UsuarioResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/sessoes": {
+      "get": {
+        "tags": [
+          "sessao-controller"
+        ],
+        "operationId": "listarTodos_1",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SessaoResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "sessao-controller"
+        ],
+        "operationId": "salvar_1",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SessaoRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/SessaoResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/servicos": {
+      "get": {
+        "tags": [
+          "servico-controller"
+        ],
+        "operationId": "listarTodos_2",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ServicoResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "servico-controller"
+        ],
+        "operationId": "salvar_2",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ServicoRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ServicoResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/servicos-contratados": {
+      "get": {
+        "tags": [
+          "servico-contratado-controller"
+        ],
+        "operationId": "listarPorPaciente",
+        "parameters": [
+          {
+            "name": "pacienteId",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ServicoContratadoResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "servico-contratado-controller"
+        ],
+        "operationId": "salvar_3",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ServicoContratadoRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ServicoContratadoResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/prontuarios": {
+      "get": {
+        "tags": [
+          "prontuario-controller"
+        ],
+        "operationId": "listarTodos_3",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ProntuarioResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "prontuario-controller"
+        ],
+        "operationId": "salvar_4",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProntuarioRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProntuarioResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/pagamentos": {
+      "get": {
+        "tags": [
+          "pagamento-controller"
+        ],
+        "operationId": "listarTodos_4",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/PagamentoResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "pagamento-controller"
+        ],
+        "operationId": "salvar_5",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PagamentoRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/PagamentoResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/pacientes": {
+      "get": {
+        "tags": [
+          "paciente-controller"
+        ],
+        "operationId": "listarTodos_5",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/PacienteResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "paciente-controller"
+        ],
+        "operationId": "salvar_6",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PacienteRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/PacienteResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/fisioterapeutas": {
+      "get": {
+        "tags": [
+          "fisioterapeuta-controller"
+        ],
+        "operationId": "listarTodos_6",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/FisioterapeutaResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "fisioterapeuta-controller"
+        ],
+        "operationId": "salvar_7",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/FisioterapeutaRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/FisioterapeutaResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/exercicios": {
+      "get": {
+        "tags": [
+          "exercicio-controller"
+        ],
+        "operationId": "listarTodos_7",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ExercicioResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "exercicio-controller"
+        ],
+        "operationId": "salvar_8",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ExercicioRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExercicioResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/exercicios-passados": {
+      "get": {
+        "tags": [
+          "exercicio-passado-controller"
+        ],
+        "operationId": "listarTodos_8",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ExercicioPassadoResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "exercicio-passado-controller"
+        ],
+        "operationId": "salvar_9",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ExercicioPassadoRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExercicioPassadoResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/evolucoes": {
+      "get": {
+        "tags": [
+          "evolucao-controller"
+        ],
+        "operationId": "listarTodos_9",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EvolucaoResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "evolucao-controller"
+        ],
+        "operationId": "salvar_10",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EvolucaoRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/EvolucaoResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/escalas": {
+      "get": {
+        "tags": [
+          "escala-controller"
+        ],
+        "operationId": "listarTodos_10",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EscalaResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "escala-controller"
+        ],
+        "operationId": "salvar_11",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EscalaRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/EscalaResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/escalas-respostas": {
+      "get": {
+        "tags": [
+          "escala-respostas-controller"
+        ],
+        "operationId": "listarTodos_11",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EscalaRespostasResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "escala-respostas-controller"
+        ],
+        "operationId": "salvar_12",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EscalaRespostasRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/EscalaRespostasResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/escalas-prontuario": {
+      "get": {
+        "tags": [
+          "escala-prontuario-controller"
+        ],
+        "operationId": "listarTodos_12",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EscalaProntuarioResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "escala-prontuario-controller"
+        ],
+        "operationId": "salvar_13",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EscalaProntuarioRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/EscalaProntuarioResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/escalas-perguntas": {
+      "get": {
+        "tags": [
+          "escala-perguntas-controller"
+        ],
+        "operationId": "listarTodos_13",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EscalaPerguntasResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "escala-perguntas-controller"
+        ],
+        "operationId": "salvar_14",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EscalaPerguntasRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/EscalaPerguntasResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/enderecos": {
+      "get": {
+        "tags": [
+          "endereco-controller"
+        ],
+        "operationId": "listarTodos_14",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EnderecoResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "endereco-controller"
+        ],
+        "operationId": "salvar_15",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EnderecoRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/EnderecoResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/documentos-prontuario": {
+      "get": {
+        "tags": [
+          "documento-prontuario-controller"
+        ],
+        "operationId": "listarTodos_15",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/DocumentoProntuarioResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "documento-prontuario-controller"
+        ],
+        "operationId": "salvar_16",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DocumentoProntuarioRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/DocumentoProntuarioResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/clinicas": {
+      "get": {
+        "tags": [
+          "clinica-controller"
+        ],
+        "operationId": "listarTodos_16",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ClinicaResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "clinica-controller"
+        ],
+        "operationId": "salvar_17",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ClinicaRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ClinicaResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/bloqueio-agenda": {
+      "get": {
+        "tags": [
+          "bloqueio-agenda-controller"
+        ],
+        "operationId": "listarTodos_17",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/BloqueioAgendaResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "bloqueio-agenda-controller"
+        ],
+        "operationId": "salvar_18",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BloqueioAgendaRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/BloqueioAgendaResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/agendamentos": {
+      "get": {
+        "tags": [
+          "agendamento-controller"
+        ],
+        "operationId": "listarTodos_18",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/AgendamentoResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "agendamento-controller"
+        ],
+        "operationId": "salvar_19",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AgendamentoRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/AgendamentoResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/agenda-fisioterapeuta": {
+      "get": {
+        "tags": [
+          "agenda-fisioterapeuta-controller"
+        ],
+        "operationId": "listarTodos_19",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/AgendaFisioterapeutaResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "agenda-fisioterapeuta-controller"
+        ],
+        "operationId": "salvar_20",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AgendaFisioterapeutaRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/AgendaFisioterapeutaResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/servicos-contratados/{id}": {
+      "get": {
+        "tags": [
+          "servico-contratado-controller"
+        ],
+        "operationId": "buscarPorId_20",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ServicoContratadoResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "patch": {
+        "tags": [
+          "servico-contratado-controller"
+        ],
+        "operationId": "atualizar_20",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ServicoContratadoRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ServicoContratadoResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/pagamentos/servico/{idServico}": {
+      "get": {
+        "tags": [
+          "pagamento-controller"
+        ],
+        "operationId": "listarPorServico",
+        "parameters": [
+          {
+            "name": "idServico",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/PagamentoResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/pagamentos/paciente/{idPaciente}": {
+      "get": {
+        "tags": [
+          "pagamento-controller"
+        ],
+        "operationId": "listarPorPaciente_1",
+        "parameters": [
+          {
+            "name": "idPaciente",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/PagamentoResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/exercicios-passados/evolucao/{idEvolucao}": {
+      "get": {
+        "tags": [
+          "exercicio-passado-controller"
+        ],
+        "operationId": "listarPorEvolucao",
+        "parameters": [
+          {
+            "name": "idEvolucao",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ExercicioPassadoResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/evolucoes/sessao/{idSessao}": {
+      "get": {
+        "tags": [
+          "evolucao-controller"
+        ],
+        "operationId": "listarPorSessao",
+        "parameters": [
+          {
+            "name": "idSessao",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EvolucaoResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/evolucoes/prontuario/{idProntuario}": {
+      "get": {
+        "tags": [
+          "evolucao-controller"
+        ],
+        "operationId": "listarPorProntuario",
+        "parameters": [
+          {
+            "name": "idProntuario",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EvolucaoResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/escalas-respostas/aplicacao/{idEscalaProntuario}": {
+      "get": {
+        "tags": [
+          "escala-respostas-controller"
+        ],
+        "operationId": "listarPorAplicacao",
+        "parameters": [
+          {
+            "name": "idEscalaProntuario",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EscalaRespostasResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/escalas-prontuario/prontuario/{idProntuario}": {
+      "get": {
+        "tags": [
+          "escala-prontuario-controller"
+        ],
+        "operationId": "listarPorProntuario_1",
+        "parameters": [
+          {
+            "name": "idProntuario",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EscalaProntuarioResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/escalas-perguntas/escala/{idEscala}": {
+      "get": {
+        "tags": [
+          "escala-perguntas-controller"
+        ],
+        "operationId": "listarPorEscala",
+        "parameters": [
+          {
+            "name": "idEscala",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EscalaPerguntasResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/documentos-prontuario/prontuario/{idProntuario}": {
+      "get": {
+        "tags": [
+          "documento-prontuario-controller"
+        ],
+        "operationId": "listarPorProntuario_2",
+        "parameters": [
+          {
+            "name": "idProntuario",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/DocumentoProntuarioResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/bloqueio-agenda/fisioterapeuta/{idFisioterapeuta}": {
+      "get": {
+        "tags": [
+          "bloqueio-agenda-controller"
+        ],
+        "operationId": "listarPorFisioterapeuta",
+        "parameters": [
+          {
+            "name": "idFisioterapeuta",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/BloqueioAgendaResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/agendamentos/disponibilidade": {
+      "get": {
+        "tags": [
+          "agendamento-controller"
+        ],
+        "operationId": "disponibilidade",
+        "parameters": [
+          {
+            "name": "idClinica",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "idFisioterapeuta",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "dataInicio",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "date"
+            }
+          },
+          {
+            "name": "dataFim",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "date"
+            }
+          },
+          {
+            "name": "idPaciente",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/DisponibilidadeSlotDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "EnderecoRequestDto": {
+        "type": "object",
+        "properties": {
+          "logradouro": {
+            "type": "string",
+            "maxLength": 45,
+            "minLength": 0
+          },
+          "numero": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "bairro": {
+            "type": "string",
+            "maxLength": 45,
+            "minLength": 0
+          },
+          "cidade": {
+            "type": "string",
+            "maxLength": 45,
+            "minLength": 0
+          },
+          "estado": {
+            "type": "string",
+            "maxLength": 2,
+            "minLength": 2
+          },
+          "cep": {
+            "type": "string",
+            "maxLength": 45,
+            "minLength": 0
+          }
+        },
+        "required": [
+          "bairro",
+          "cep",
+          "cidade",
+          "estado",
+          "logradouro",
+          "numero"
+        ]
+      },
+      "UsuarioRequestDto": {
+        "type": "object",
+        "properties": {
+          "endereco": {
+            "$ref": "#/components/schemas/EnderecoRequestDto"
+          },
+          "nome": {
+            "type": "string",
+            "maxLength": 255,
+            "minLength": 0
+          },
+          "dataNascimento": {
+            "type": "string",
+            "format": "date"
+          },
+          "senha": {
+            "type": "string",
+            "maxLength": 60,
+            "minLength": 8
+          },
+          "email": {
+            "type": "string",
+            "format": "email",
+            "minLength": 1
+          },
+          "celular": {
+            "type": "string",
+            "maxLength": 14,
+            "minLength": 13
+          },
+          "telefone": {
+            "type": "string",
+            "maxLength": 13,
+            "minLength": 12
+          },
+          "tipoUsuario": {
+            "type": "string",
+            "enum": [
+              "PACIENTE",
+              "FISIOTERAPEUTA",
+              "DONO_CLINICA"
+            ]
+          },
+          "statusUsuario": {
+            "type": "string",
+            "enum": [
+              "INATIVO",
+              "ATIVO"
+            ]
+          }
+        },
+        "required": [
+          "celular",
+          "dataNascimento",
+          "email",
+          "endereco",
+          "nome",
+          "senha",
+          "statusUsuario",
+          "tipoUsuario"
+        ]
+      },
+      "EnderecoResponseDto": {
+        "type": "object",
+        "properties": {
+          "idEndereco": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "logradouro": {
+            "type": "string"
+          },
+          "numero": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "bairro": {
+            "type": "string"
+          },
+          "cidade": {
+            "type": "string"
+          },
+          "estado": {
+            "type": "string"
+          },
+          "cep": {
+            "type": "string"
+          }
+        }
+      },
+      "UsuarioResponseDto": {
+        "type": "object",
+        "properties": {
+          "idUsuario": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "endereco": {
+            "$ref": "#/components/schemas/EnderecoResponseDto"
+          },
+          "nome": {
+            "type": "string"
+          },
+          "email": {
+            "type": "string"
+          },
+          "celular": {
+            "type": "string"
+          },
+          "telefone": {
+            "type": "string"
+          },
+          "dataNascimento": {
+            "type": "string",
+            "format": "date"
+          },
+          "tipoUsuario": {
+            "type": "string",
+            "enum": [
+              "PACIENTE",
+              "FISIOTERAPEUTA",
+              "DONO_CLINICA"
+            ]
+          },
+          "dataCadastro": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "statusUsuario": {
+            "type": "string",
+            "enum": [
+              "INATIVO",
+              "ATIVO"
+            ]
+          }
+        }
+      },
+      "SessaoRequestDto": {
+        "type": "object",
+        "properties": {
+          "idAgendamento": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idServicoContratado": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "dataSessao": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "descricao": {
+            "type": "string",
+            "maxLength": 255,
+            "minLength": 0
+          },
+          "status_sessao": {
+            "type": "string",
+            "enum": [
+              "CANCELADA",
+              "FALTA",
+              "REALIZADA"
+            ]
+          },
+          "tipo_sessao": {
+            "type": "string",
+            "enum": [
+              "AVALIACAO",
+              "TRATAMENTO",
+              "RECOVERY"
+            ]
+          },
+          "gera_cobranca": {
+            "type": "boolean"
+          },
+          "pago": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "dataSessao",
+          "descricao",
+          "idAgendamento",
+          "idServicoContratado",
+          "status_sessao",
+          "tipo_sessao"
+        ]
+      },
+      "AgendamentoResponseDto": {
+        "type": "object",
+        "properties": {
+          "idAgendamento": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idClinica": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idFisioterapeuta": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idPaciente": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idServicoContratado": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "dataAgendamento": {
+            "type": "string",
+            "format": "date"
+          },
+          "horaInicio": {
+            "type": "string"
+          },
+          "horaFim": {
+            "type": "string"
+          },
+          "statusAgendamento": {
+            "type": "string",
+            "enum": [
+              "INATIVO",
+              "ATIVO"
+            ]
+          },
+          "observacao": {
+            "type": "string"
+          }
+        }
+      },
+      "SessaoResponseDto": {
+        "type": "object",
+        "properties": {
+          "idSessao": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "agendamento": {
+            "$ref": "#/components/schemas/AgendamentoResponseDto"
+          },
+          "idServicoContratado": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "pago": {
+            "type": "boolean"
+          },
+          "dataSessao": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "descricao": {
+            "type": "string"
+          },
+          "status_sessao": {
+            "type": "string",
+            "enum": [
+              "CANCELADA",
+              "FALTA",
+              "REALIZADA"
+            ]
+          },
+          "tipo_sessao": {
+            "type": "string",
+            "enum": [
+              "AVALIACAO",
+              "TRATAMENTO",
+              "RECOVERY"
+            ]
+          },
+          "gera_cobranca": {
+            "type": "boolean"
+          }
+        }
+      },
+      "ServicoRequestDto": {
+        "type": "object",
+        "properties": {
+          "nome": {
+            "type": "string",
+            "maxLength": 45,
+            "minLength": 0
+          },
+          "quantidadeSessoes": {
+            "type": "integer",
+            "format": "int32",
+            "minimum": 1
+          },
+          "tipo": {
+            "type": "string",
+            "maxLength": 20,
+            "minLength": 0
+          },
+          "statusServico": {
+            "type": "string",
+            "enum": [
+              "INATIVO",
+              "ATIVO"
+            ]
+          },
+          "valorSessao": {
+            "type": "number",
+            "minimum": 0.01
+          }
+        },
+        "required": [
+          "nome",
+          "quantidadeSessoes",
+          "statusServico",
+          "tipo",
+          "valorSessao"
+        ]
+      },
+      "ServicoResponseDto": {
+        "type": "object",
+        "properties": {
+          "idServico": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "nome": {
+            "type": "string"
+          },
+          "quantidade_sessoes": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "tipo": {
+            "type": "string"
+          },
+          "statusServico": {
+            "type": "string",
+            "enum": [
+              "INATIVO",
+              "ATIVO"
+            ]
+          },
+          "valorSessao": {
+            "type": "number"
+          }
+        }
+      },
+      "ProntuarioRequestDto": {
+        "type": "object",
+        "properties": {
+          "idPaciente": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "statusProntuario": {
+            "type": "string"
+          },
+          "observacaoInicial": {
+            "type": "string",
+            "maxLength": 255,
+            "minLength": 0
+          }
+        },
+        "required": [
+          "idPaciente",
+          "statusProntuario"
+        ]
+      },
+      "ProntuarioResponseDto": {
+        "type": "object",
+        "properties": {
+          "idProntuario": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idPaciente": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "dataAbertura": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "statusProntuario": {
+            "type": "string"
+          },
+          "observacaoInicial": {
+            "type": "string"
+          }
+        }
+      },
+      "PagamentoRequestDto": {
+        "type": "object",
+        "properties": {
+          "idPaciente": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idServico": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "valor": {
+            "type": "number",
+            "minimum": 0
+          },
+          "formaPagamento": {
+            "type": "string",
+            "maxLength": 45,
+            "minLength": 0
+          },
+          "statusPagamento": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "dataConcluida": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "PagamentoResponseDto": {
+        "type": "object",
+        "properties": {
+          "idPagamento": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idPaciente": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idServico": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "valor": {
+            "type": "number"
+          },
+          "formaPagamento": {
+            "type": "string"
+          },
+          "statusPagamento": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "dataConcluida": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "PacienteRequestDto": {
+        "type": "object",
+        "properties": {
+          "usuario": {
+            "$ref": "#/components/schemas/UsuarioRequestDto"
+          },
+          "cpf": {
+            "type": "string",
+            "maxLength": 11,
+            "minLength": 11,
+            "pattern": "\\d{11}"
+          },
+          "permiteAtendimentoGrupo": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "cpf",
+          "permiteAtendimentoGrupo",
+          "usuario"
+        ]
+      },
+      "PacienteResponseDto": {
+        "type": "object",
+        "properties": {
+          "idPaciente": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "usuario": {
+            "$ref": "#/components/schemas/UsuarioResponseDto"
+          },
+          "cpf": {
+            "type": "string"
+          },
+          "permiteAtendimentoGrupo": {
+            "type": "boolean"
+          }
+        }
+      },
+      "FisioterapeutaRequestDto": {
+        "type": "object",
+        "properties": {
+          "usuario": {
+            "$ref": "#/components/schemas/UsuarioRequestDto"
+          },
+          "crefito": {
+            "type": "string",
+            "maxLength": 10,
+            "minLength": 0
+          },
+          "especialidade": {
+            "type": "string",
+            "maxLength": 45,
+            "minLength": 0
+          },
+          "cnpj": {
+            "type": "string",
+            "maxLength": 14,
+            "minLength": 14,
+            "pattern": "\\d{14}"
+          }
+        },
+        "required": [
+          "cnpj",
+          "crefito",
+          "especialidade",
+          "usuario"
+        ]
+      },
+      "FisioterapeutaResponseDto": {
+        "type": "object",
+        "properties": {
+          "idFisioterapeuta": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "usuario": {
+            "$ref": "#/components/schemas/UsuarioResponseDto"
+          },
+          "crefito": {
+            "type": "string"
+          },
+          "especialidade": {
+            "type": "string"
+          },
+          "cnpj": {
+            "type": "string"
+          }
+        }
+      },
+      "ExercicioRequestDto": {
+        "type": "object",
+        "properties": {
+          "categoria": {
+            "type": "string",
+            "maxLength": 45,
+            "minLength": 0
+          },
+          "nome": {
+            "type": "string",
+            "maxLength": 45,
+            "minLength": 0
+          }
+        },
+        "required": [
+          "categoria",
+          "nome"
+        ]
+      },
+      "ExercicioResponseDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "categoria": {
+            "type": "string"
+          },
+          "nome": {
+            "type": "string"
+          }
+        }
+      },
+      "ExercicioPassadoRequestDto": {
+        "type": "object",
+        "properties": {
+          "idExercicio": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idEvolucao": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "segmento": {
+            "type": "string",
+            "maxLength": 45,
+            "minLength": 0
+          },
+          "quantidadeSeries": {
+            "type": "integer",
+            "format": "int32",
+            "minimum": 0
+          },
+          "quantidadeRepeticoes": {
+            "type": "integer",
+            "format": "int32",
+            "minimum": 0
+          },
+          "carga": {
+            "type": "integer",
+            "format": "int32",
+            "minimum": 0
+          },
+          "tempo": {
+            "type": "string"
+          },
+          "local": {
+            "type": "string",
+            "maxLength": 45,
+            "minLength": 0
+          }
+        },
+        "required": [
+          "carga",
+          "idEvolucao",
+          "idExercicio",
+          "local",
+          "quantidadeRepeticoes",
+          "quantidadeSeries",
+          "segmento",
+          "tempo"
+        ]
+      },
+      "ExercicioPassadoResponseDto": {
+        "type": "object",
+        "properties": {
+          "idExercicioPassado": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idExercicio": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idEvolucao": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "segmento": {
+            "type": "string"
+          },
+          "quantidadeSeries": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "quantidadeRepeticoes": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "carga": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "tempo": {
+            "type": "string"
+          },
+          "local": {
+            "type": "string"
+          }
+        }
+      },
+      "EvolucaoRequestDto": {
+        "type": "object",
+        "properties": {
+          "idSessao": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idProntuario": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "dataEvolucao": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "conduta": {
+            "type": "string",
+            "maxLength": 255,
+            "minLength": 0
+          },
+          "avaliacao": {
+            "type": "string",
+            "maxLength": 255,
+            "minLength": 0
+          },
+          "observacao": {
+            "type": "string",
+            "maxLength": 255,
+            "minLength": 0
+          }
+        },
+        "required": [
+          "avaliacao",
+          "conduta",
+          "dataEvolucao",
+          "idProntuario",
+          "idSessao",
+          "observacao"
+        ]
+      },
+      "EvolucaoResponseDto": {
+        "type": "object",
+        "properties": {
+          "idEvolucao": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idSessao": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idProntuario": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "dataEvolucao": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "conduta": {
+            "type": "string"
+          },
+          "avaliacao": {
+            "type": "string"
+          },
+          "observacao": {
+            "type": "string"
+          }
+        }
+      },
+      "EscalaRequestDto": {
+        "type": "object",
+        "properties": {
+          "nome": {
+            "type": "string",
+            "maxLength": 45,
+            "minLength": 0
+          },
+          "descricao": {
+            "type": "string",
+            "maxLength": 45,
+            "minLength": 0
+          }
+        },
+        "required": [
+          "descricao",
+          "nome"
+        ]
+      },
+      "EscalaResponseDto": {
+        "type": "object",
+        "properties": {
+          "idEscala": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "nome": {
+            "type": "string"
+          },
+          "descricao": {
+            "type": "string"
+          }
+        }
+      },
+      "EscalaRespostasRequestDto": {
+        "type": "object",
+        "properties": {
+          "idEscalaProntuario": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idEscalaPerguntas": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "valorResposta": {
+            "type": "string",
+            "maxLength": 45,
+            "minLength": 0
+          }
+        },
+        "required": [
+          "idEscalaPerguntas",
+          "idEscalaProntuario",
+          "valorResposta"
+        ]
+      },
+      "EscalaRespostasResponseDto": {
+        "type": "object",
+        "properties": {
+          "idEscalaRespostas": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idEscalaProntuario": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idEscalaPerguntas": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "valorResposta": {
+            "type": "string"
+          }
+        }
+      },
+      "EscalaProntuarioRequestDto": {
+        "type": "object",
+        "properties": {
+          "idProntuario": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idEscala": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "dataResposta": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "required": [
+          "dataResposta",
+          "idEscala",
+          "idProntuario"
+        ]
+      },
+      "EscalaProntuarioResponseDto": {
+        "type": "object",
+        "properties": {
+          "idEscalaProntuario": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idProntuario": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idEscala": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "dataResposta": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "EscalaPerguntasRequestDto": {
+        "type": "object",
+        "properties": {
+          "idEscala": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "tituloPergunta": {
+            "type": "string",
+            "maxLength": 45,
+            "minLength": 0
+          },
+          "tipoDado": {
+            "type": "string",
+            "maxLength": 45,
+            "minLength": 0
+          }
+        },
+        "required": [
+          "idEscala",
+          "tipoDado",
+          "tituloPergunta"
+        ]
+      },
+      "EscalaPerguntasResponseDto": {
+        "type": "object",
+        "properties": {
+          "idEscalaPerguntas": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idEscala": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "tituloPergunta": {
+            "type": "string"
+          },
+          "tipoDado": {
+            "type": "string"
+          }
+        }
+      },
+      "DocumentoProntuarioRequestDto": {
+        "type": "object",
+        "properties": {
+          "idProntuario": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "nomeArquivo": {
+            "type": "string",
+            "maxLength": 45,
+            "minLength": 0
+          },
+          "tipoDocumento": {
+            "type": "string",
+            "maxLength": 45,
+            "minLength": 0
+          },
+          "s3Key": {
+            "type": "string",
+            "maxLength": 45,
+            "minLength": 0
+          },
+          "urlDocumento": {
+            "type": "string",
+            "maxLength": 45,
+            "minLength": 0
+          },
+          "dataUpload": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "required": [
+          "dataUpload",
+          "idProntuario",
+          "nomeArquivo",
+          "s3Key",
+          "tipoDocumento",
+          "urlDocumento"
+        ]
+      },
+      "DocumentoProntuarioResponseDto": {
+        "type": "object",
+        "properties": {
+          "idDocumento": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idProntuario": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "nomeArquivo": {
+            "type": "string"
+          },
+          "tipoDocumento": {
+            "type": "string"
+          },
+          "s3Key": {
+            "type": "string"
+          },
+          "urlDocumento": {
+            "type": "string"
+          },
+          "dataUpload": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "ClinicaRequestDto": {
+        "type": "object",
+        "properties": {
+          "endereco": {
+            "$ref": "#/components/schemas/EnderecoRequestDto"
+          },
+          "nome": {
+            "type": "string",
+            "maxLength": 255,
+            "minLength": 0
+          },
+          "cnpj": {
+            "type": "string",
+            "maxLength": 14,
+            "minLength": 14,
+            "pattern": "\\d{14}"
+          },
+          "email": {
+            "type": "string",
+            "format": "email",
+            "maxLength": 45,
+            "minLength": 0
+          },
+          "celular": {
+            "type": "string",
+            "maxLength": 14,
+            "minLength": 10
+          },
+          "telefone": {
+            "type": "string",
+            "maxLength": 14,
+            "minLength": 10
+          }
+        },
+        "required": [
+          "celular",
+          "cnpj",
+          "email",
+          "endereco",
+          "nome"
+        ]
+      },
+      "ClinicaResponseDto": {
+        "type": "object",
+        "properties": {
+          "idClinica": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "endereco": {
+            "$ref": "#/components/schemas/EnderecoResponseDto"
+          },
+          "nome": {
+            "type": "string"
+          },
+          "cnpj": {
+            "type": "string"
+          },
+          "email": {
+            "type": "string"
+          },
+          "celular": {
+            "type": "string"
+          },
+          "telefone": {
+            "type": "string"
+          }
+        }
+      },
+      "BloqueioAgendaRequestDto": {
+        "type": "object",
+        "properties": {
+          "idFisioterapeuta": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idClinica": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "dataInicio": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "dataFim": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "diaInteiro": {
+            "type": "boolean"
+          },
+          "tipoBloqueio": {
+            "type": "string",
+            "enum": [
+              "COMPROMISSO",
+              "FERIAS",
+              "FOLGA"
+            ]
+          }
+        },
+        "required": [
+          "dataFim",
+          "dataInicio",
+          "diaInteiro",
+          "idFisioterapeuta",
+          "tipoBloqueio"
+        ]
+      },
+      "AgendamentoImpactado": {
+        "type": "object",
+        "properties": {
+          "idAgendamento": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "data": {
+            "type": "string"
+          },
+          "horaInicio": {
+            "type": "string"
+          },
+          "horaFim": {
+            "type": "string"
+          },
+          "nomePaciente": {
+            "type": "string"
+          }
+        }
+      },
+      "BloqueioAgendaResponseDto": {
+        "type": "object",
+        "properties": {
+          "idBloqueio": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idFisioterapeuta": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idClinica": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "dataInicio": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "dataFim": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "diaInteiro": {
+            "type": "boolean"
+          },
+          "tipoBloqueio": {
+            "type": "string",
+            "enum": [
+              "COMPROMISSO",
+              "FERIAS",
+              "FOLGA"
+            ]
+          },
+          "alertasAgendamento": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AgendamentoImpactado"
+            }
+          }
+        }
+      },
+      "AgendamentoRequestDto": {
+        "type": "object",
+        "properties": {
+          "idClinica": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idFisioterapeuta": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idPaciente": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idServicoContratado": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "dataAgendamento": {
+            "type": "string",
+            "format": "date"
+          },
+          "horaInicio": {
+            "type": "string"
+          },
+          "horaFim": {
+            "type": "string"
+          },
+          "statusAgendamento": {
+            "type": "string",
+            "enum": [
+              "INATIVO",
+              "ATIVO"
+            ]
+          },
+          "observacao": {
+            "type": "string",
+            "maxLength": 255,
+            "minLength": 0
+          }
+        },
+        "required": [
+          "dataAgendamento",
+          "horaFim",
+          "horaInicio",
+          "idClinica",
+          "idFisioterapeuta",
+          "idPaciente",
+          "idServicoContratado",
+          "statusAgendamento"
+        ]
+      },
+      "AgendaFisioterapeutaRequestDto": {
+        "type": "object",
+        "properties": {
+          "idFisioterapeuta": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idClinica": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "diaSemana": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "tipoRegra": {
+            "type": "string",
+            "enum": [
+              "SEMANAL",
+              "SUBSTITUIR"
+            ]
+          },
+          "dataAgenda": {
+            "type": "string",
+            "format": "date"
+          },
+          "horaInicio": {
+            "type": "string"
+          },
+          "horaFim": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "horaFim",
+          "horaInicio",
+          "idClinica",
+          "idFisioterapeuta",
+          "tipoRegra"
+        ]
+      },
+      "AgendaFisioterapeutaResponseDto": {
+        "type": "object",
+        "properties": {
+          "idAgendaFisioterapeuta": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idFisioterapeuta": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idClinica": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "diaSemana": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "tipoRegra": {
+            "type": "string",
+            "enum": [
+              "SEMANAL",
+              "SUBSTITUIR"
+            ]
+          },
+          "dataAgenda": {
+            "type": "string",
+            "format": "date"
+          },
+          "horaInicio": {
+            "type": "string"
+          },
+          "horaFim": {
+            "type": "string"
+          },
+          "alertasAgendamento": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AgendamentoImpactado"
+            }
+          }
+        }
+      },
+      "AuthRequestDto": {
+        "type": "object",
+        "properties": {
+          "email": {
+            "type": "string",
+            "minLength": 1
+          },
+          "senha": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "email",
+          "senha"
+        ]
+      },
+      "AuthResponseDto": {
+        "type": "object",
+        "properties": {
+          "idUsuario": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idEndereco": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "nome": {
+            "type": "string"
+          },
+          "dataNascimento": {
+            "type": "string",
+            "format": "date"
+          },
+          "email": {
+            "type": "string"
+          },
+          "celular": {
+            "type": "string"
+          },
+          "telefone": {
+            "type": "string"
+          },
+          "tipoUsuario": {
+            "type": "string",
+            "enum": [
+              "PACIENTE",
+              "FISIOTERAPEUTA",
+              "DONO_CLINICA"
+            ]
+          },
+          "dataCadastro": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "statusUsuario": {
+            "type": "string",
+            "enum": [
+              "INATIVO",
+              "ATIVO"
+            ]
+          },
+          "tokenJwt": {
+            "type": "string"
+          }
+        }
+      },
+      "ServicoContratadoRequestDto": {
+        "type": "object",
+        "properties": {
+          "idPaciente": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idServico": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "sessoesContratadas": {
+            "type": "integer",
+            "format": "int32",
+            "minimum": 1
+          },
+          "dataHora": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "observacao": {
+            "type": "string"
+          },
+          "statusServico": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "idPaciente",
+          "idServico"
+        ]
+      },
+      "ServicoContratadoResponseDto": {
+        "type": "object",
+        "properties": {
+          "idServicoContratado": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idPaciente": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idServico": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "sessoesContratadas": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "sessoesUtilizadas": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "dataHora": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "statusServico": {
+            "type": "string",
+            "enum": [
+              "EM_ANDAMENTO",
+              "CONCLUIDO",
+              "CANCELADO"
+            ]
+          },
+          "observacao": {
+            "type": "string"
+          }
+        }
+      },
+      "DisponibilidadeSlotDto": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "string",
+            "format": "date"
+          },
+          "horaInicio": {
+            "type": "string"
+          },
+          "disponivel": {
+            "type": "boolean"
+          },
+          "emFerias": {
+            "type": "boolean"
+          },
+          "substitutos": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SubstitutoDto"
+            }
+          }
+        }
+      },
+      "SubstitutoDto": {
+        "type": "object",
+        "properties": {
+          "idFisioterapeuta": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "nomeUsuario": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
