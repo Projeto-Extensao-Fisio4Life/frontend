@@ -1,16 +1,28 @@
 <!doctype html>
-<html lang="pt-br">
+<html lang="PT-BR">
   <head>
-    
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Fisio4Life</title>
-    
+    <meta
+      name="description"
+      content="Explore Fisio4Life's specialized physiotherapy services, care approach, professionals, and São Paulo clinics, then easily book an individual assessment."
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" type="image/png" href="./src/assets/favicon.png" />
+    <script>
+      (() => {
+        try {
+          const saved = localStorage.getItem("fisio4life:theme");
+          document.documentElement.dataset.theme = saved === "dark" ? "dark" : "light";
+        } catch {
+          document.documentElement.dataset.theme = "light";
+        }
+      })();
+    </script>
   </head>
   <body>
-    
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
-    
   </body>
 </html>
